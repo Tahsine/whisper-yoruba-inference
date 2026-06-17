@@ -61,7 +61,6 @@ demo = gr.Interface(
         "[Modèle sur Hugging Face](https://huggingface.co/KalineZephyr/whisper-small-yoruba-finetuned) | "
         "Fine-tuné sur Kaggle (2×Tesla T4)"
     ),
-    allow_flagging="never",
 )
 
 if __name__ == "__main__":
