@@ -30,7 +30,7 @@ python app.py
 ```
 
 Ou directement en ligne sur **Hugging Face Spaces** :
-[https://huggingface.co/spaces/KalineZephyr/whisper-yoruba](https://huggingface.co/spaces/KalineZephyr/whisper-yoruba)
+[https://huggingface.co/spaces/KalineZephyr/whisper-yoruba-gradio-inference](https://huggingface.co/spaces/KalineZephyr/whisper-yoruba-gradio-inference)
 
 ## Résultats
 
